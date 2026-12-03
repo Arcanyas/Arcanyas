@@ -3,6 +3,7 @@
 My name is Ariana Stidham, my pronouns are she/they, I am a final year Robotics and AI student at UCL doing an Integrated Masters. I particularly enjoy creating technology for helping people like a recent sit to stand exoskeleton I created as a part of a team to support movement during sit to stand movements. Aside from my love of robotics and coding, I enjoy being artistic through painting nails or sketching. I was the president of the UCL Pokémon Society and even had the honour of being on BBC breakfast for Pokémons 30th anniversary!
 
 ## Previous Experience 
+* Robothink / Creative IQ - Coding and Robotics Instructor 
 * HSBC - Software Engineering Intern 
 * Noah's Ark Lab - Research Intern
 * UCL - Programming Tutor
@@ -15,6 +16,7 @@ You can find out more on my [LinkedIN](https://www.linkedin.com/in/nina-ariana-s
 - [50 plus and fabulous](https://github.com/Arcanyas/50-fab) - A website I worked on at the request of a personal trainer, I particularly enjoyed making the testimonials section! All assets images etc. have been kept locally as to maintain security. 
 - [Land of the CPU](https://github.com/Arcanyas/CPUGame) - A game I made entirely using C++ and SDL2 (no game engine) --> all assets similar to 50 plus and fabulous have been kept locally and not uploaded to the repository.
 - [Adaptive Insulin Dosing](https://github.com/Arcanyas/AdaptiveInsulinDosing) - An EnMPC combining LSTM and Random Forest forecasts with the Bergman physiological model, which predicts ideal insulin based on predicted glucose levels.
+- [AccessAutofill - Independent Living Grant Form](https://github.com/Arcanyas/AccessAutofill) - An AI-assisted Chrome extension that helps visually impaired users understand and complete online forms through voice. 
 - [TSA for sit to stand](https://github.com/Arcanyas/TSASTSProject.git) - Mujoco simulation to simulate sit to stand and estimate torques and times for activation motors on a sit to stand exoskeleton to ensure the best efficiency. 
 
 ## Projects with Videos
@@ -24,6 +26,7 @@ Unfortunately, not all projects have a repository that I am able to publicly sha
 * [AI Nutrionist Project](https://www.youtube.com/watch?v=UFb6YIcaXoY&t=2s) - see about how me and my team made an AI nutritionist!
 * [Shelf Life](https://tr.ee/HFxPENjTpQ) - The beginnings of an idea for an AI fridge ❄️
 * [OSC Audiotool](https://tr.ee/gSRHwc_ji4) - Checkout our audiotool hackathon winning project 🎶
+* [AccessAutofill - Independent Living Grant Form](https://www.loom.com/share/ae89ccfd4c5b4dce934a67c09f3374dd) - Checkout our video from our AI agents for accessibility hackathon win!
 * [50+andfab](https://tr.ee/kratkV_Kcm) - 50 plus and fabulous video I made for the website 🪩
 
 I have also prior dabbled in creating videos for companies showcasing their tech, an example of this being DiFY which I helped showcase their ability to create agents by showing how one can be used to create React interfaces in a few simple steps. 
